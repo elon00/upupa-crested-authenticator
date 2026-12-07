@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms upupa_crested_authenticator_reentrancy_blocked
+#print axioms upupa_crested_authenticator_underpaid_rejected
+#print axioms upupa_crested_authenticator_zero_owner_rejected
+#print axioms upupa_crested_authenticator_mint_preserves_cap
+#print axioms upupa_crested_authenticator_mint_conserves_supply_diff
+end LeanVerify
